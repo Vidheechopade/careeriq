@@ -1,0 +1,19 @@
+services:
+  # CareerIQ — Unified Flask + React Web Service
+  - type: web
+    name: careeriq
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+
+    # Environment variables — set secret values in the Render dashboard
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false          # Must be set manually in the Render dashboard
+      - key: SECRET_KEY
+        generateValue: true  # Render will auto-generate a secure random secret key
+      - key: PYTHON_VERSION
+        value: "3.11"
+
+    # Health check to confirm the service is running
+    healthCheckPath: /api/health
