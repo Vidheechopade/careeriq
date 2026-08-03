@@ -5,7 +5,7 @@ CareerIQ is an AI-powered career assistant designed to help users optimize their
 The system integrates Artificial Intelligence with modern web technologies to provide intelligent career coaching and automated resume analysis.
 
 ---
-##Link of chatbot 
+## Link of chatbot 
 * https://careeriq-fraf.onrender.com/
 ## 🚀 Features
 
